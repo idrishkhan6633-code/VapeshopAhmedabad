@@ -5,11 +5,11 @@ import { SITE_CONFIG } from "@/config/site";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
   title: {
-    default: `${SITE_CONFIG.name} — #1 Authentic Vape Store & 30-Min Express Delivery`,
+    default: `${SITE_CONFIG.name} | 100% Authentic & 30-Min Delivery`,
     template: `%s | ${SITE_CONFIG.name}`,
   },
   description:
-    "Best Vape Shop in Ahmedabad for 100% genuine QR-verified disposable vapes (IGET, ELFBAR), IQOS ILUMA kits, SMOK pod systems, and VGOD nic salts with 30-60 minute discreet delivery across SG Highway, Satellite, Prahlad Nagar & 120+ Ahmedabad areas.",
+    "Order 100% genuine IGET, ELFBAR, IQOS ILUMA & SMOK vapes in Ahmedabad. QR-verified stock with 30-60 min discreet delivery across SG Highway, Satellite & Bopal.",
   alternates: {
     canonical: "/",
   },
