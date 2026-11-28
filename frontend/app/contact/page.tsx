@@ -49,7 +49,7 @@ export default function ContactPage() {
                   Order on WhatsApp
                 </h2>
                 <p className="text-base font-extrabold text-[#442d84]">
-                  +91 90029 90018
+                  +91 62653 21741
                 </p>
                 <p className="text-xs text-[#5C5470]">
                   WhatsApp chat only — instant stock confirmation, flavor list,

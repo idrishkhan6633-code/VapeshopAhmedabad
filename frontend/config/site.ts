@@ -7,8 +7,8 @@ export const SITE_CONFIG = {
   logoPath: "/logo.png",
   ogBannerPath: "/images/Neon IGET Vape Product Showcase.png",
   deliveryTime: "30-60 Mins",
-  whatsappNumber: "919002990018",
-  whatsappBaseUrl: "https://wa.me/919002990018",
+  whatsappNumber: "916265321741",
+  whatsappBaseUrl: "https://wa.me/916265321741",
   desktopBanners: [
     {
       src: "/images/Neon IGET Vape Product Showcase.png",

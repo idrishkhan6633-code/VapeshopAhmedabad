@@ -26,8 +26,9 @@ export default function ProductCatalog() {
       All: PRODUCTS.length,
       "Disposable Vapes": 0,
       "Pod Systems": 0,
-      "IQOS ILUMA Kits": 0,
       "Starter Kits": 0,
+      "Premium E-Liquids": 0,
+      "Coils & Pods": 0,
     };
     for (const item of PRODUCTS) {
       counts[item.category] += 1;
