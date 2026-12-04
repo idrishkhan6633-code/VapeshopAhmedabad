@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Navbar from "@/components/sections/Navbar";
 import HeroBanner from "@/components/sections/HeroBanner";
 import StoreIntro from "@/components/sections/StoreIntro";
@@ -7,6 +8,12 @@ import ReviewsSection from "@/components/sections/ReviewsSection";
 import WhyAndFaq from "@/components/sections/WhyAndFaq";
 import Footer from "@/components/sections/Footer";
 import HomeJsonLd from "@/components/seo/JsonLd";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
 
 export default function HomePage() {
   return (

@@ -6,8 +6,11 @@ import { SITE_CONFIG } from "@/config/site";
 import { AHMEDABAD_LOCATIONS } from "@/data/locations";
 
 export const metadata: Metadata = {
-  title: `Store Locations & 120 Express Hubs | ${SITE_CONFIG.name}`,
-  description: `Explore all ${AHMEDABAD_LOCATIONS.length} Ahmedabad neighborhoods and PIN codes covered by ${SITE_CONFIG.name} for 15-60 minute discreet doorstep vape delivery.`,
+  title: `Vape Shop Near Me in Ahmedabad — 120+ Express Delivery Locations`,
+  description: `Find a verified vape shop near you in Ahmedabad. ${SITE_CONFIG.name} covers ${AHMEDABAD_LOCATIONS.length} Ahmedabad areas & PIN codes with 15-60 min discreet cash-on-delivery dispatch.`,
+  alternates: {
+    canonical: "/locations",
+  },
 };
 
 export default function LocationsPage() {

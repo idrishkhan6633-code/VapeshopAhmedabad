@@ -48,10 +48,12 @@ export default function StoreIntro() {
             </h1>
 
             <p className="text-xs sm:text-[13px] text-[#5C5470] max-w-2xl leading-relaxed">
-              Looking for a verified vape shop in Ahmedabad? Get 100% genuine
-              disposable vapes (IGET, ELFBAR), IQOS ILUMA kits, refillable kits,
-              and premium nicotine salts delivered within 30-60 minutes across
-              all Ahmedabad neighborhoods.
+              Searching for a trusted <strong>vape shop near me in Ahmedabad</strong>?
+              Buy 100% genuine disposable vapes (Elfbar, Lost Mary, iGET, Geek
+              Bar, Nasty Bolt), Uwell Caliburn &amp; Vaporesso pod systems, and
+              imported nicotine salts with 30-60 minute discreet cash on
+              delivery across SG Highway, Satellite, Prahlad Nagar &amp; 120+
+              Ahmedabad areas.
             </p>
 
             <div className="flex flex-wrap items-center gap-2.5 pt-1">

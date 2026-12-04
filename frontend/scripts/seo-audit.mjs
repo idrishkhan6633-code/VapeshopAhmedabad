@@ -156,13 +156,27 @@ async function main() {
     record("FAIL", "sitemap.xml", `Status ${sitemap.status}`);
   }
 
-  // 7. Key routes check
-  for (const route of ["/locations", "/blog", "/contact", "/non-existent-route-404"]) {
+  // 7. Key routes & self-canonical check
+  for (const route of [
+    "/locations",
+    "/locations/sg-highway",
+    "/products/elfbar-bc5000-grape-energy",
+    "/blog",
+    "/contact",
+    "/non-existent-route-404",
+  ]) {
     const res = await fetchText(`${baseUrl}${route}`);
     if (route.includes("404")) {
       record(res.status === 404 ? "PASS" : "FAIL", `404 check (${route})`, `Status ${res.status}`);
     } else {
-      record(res.status === 200 ? "PASS" : "FAIL", `Route ${route}`, `Status ${res.status}`);
+      const $sub = cheerio.load(res.text);
+      const subCanonical = $sub('link[rel="canonical"]').attr("href")?.trim() || "";
+      const hasSelfCanonical = subCanonical.endsWith(route);
+      record(
+        res.status === 200 && hasSelfCanonical ? "PASS" : "FAIL",
+        `Route ${route}`,
+        `Status ${res.status}, canonical: ${subCanonical}`
+      );
     }
   }
 

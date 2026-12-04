@@ -5,9 +5,12 @@ import Footer from "@/components/sections/Footer";
 import { SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: `Vape Blog — Buying Guides & Ahmedabad Delivery Advice | ${SITE_CONFIG.name}`,
+  title: "Vape Blog Ahmedabad — Buying Guides, Reviews & Delivery Tips",
   description:
-    "20 expert buying guides, device reviews, QR verification walkthroughs, and Ahmedabad same-day vape delivery advice.",
+    "20 expert vape buying guides, Elfbar & iGET device reviews, QR authenticity checks, and Ahmedabad same-day vape delivery advice.",
+  alternates: {
+    canonical: "/blog",
+  },
 };
 
 export default function BlogPage() {

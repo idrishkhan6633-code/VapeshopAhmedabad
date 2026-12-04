@@ -26,7 +26,7 @@ Implemented and verified the Next.js App Router + Tailwind CSS website for **Vap
 [PASS] X-Robots-Tag: No noindex header on homepage
 [PASS] Title tag: "Vape Shop Ahmedabad — #1 Authentic Vape Store & 30-Min Express Delivery" (71 chars)
 [PASS] Meta description: 247 chars
-[PASS] Canonical URL: https://vapeshoppahmedabad.com
+[PASS] Canonical URL: https://www.vapeshoppahmedabad.com
 [PASS] Robots meta: index, follow
 [PASS] Primary H1: "Vape Shop Ahmedabad — #1 Authentic Store & 30-Min Fast Delivery"
 [PASS] Image alt attributes: All 36 images have alt attributes
@@ -47,6 +47,6 @@ Summary: 16 checks, 0 critical failure(s).
 - `schema-dts` (dev) — TypeScript Schema.org definitions
 
 ## 5. Pre-Launch Checklist
-- [x] Production domain configured as `https://vapeshoppahmedabad.com` in `config/site.ts` and `.env.example`.
-- [ ] Verify the site in Google Search Console and submit `https://vapeshoppahmedabad.com/sitemap.xml`.
-- [ ] Run Google Rich Results Test & PageSpeed Insights on `https://vapeshoppahmedabad.com` after deployment.
+- [x] Production domain configured as `https://www.vapeshoppahmedabad.com` in `config/site.ts` and `.env.example`.
+- [ ] Verify the site in Google Search Console and submit `https://www.vapeshoppahmedabad.com/sitemap.xml`.
+- [ ] Run Google Rich Results Test & PageSpeed Insights on `https://www.vapeshoppahmedabad.com` after deployment.

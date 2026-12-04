@@ -312,15 +312,19 @@ export const FOOTER_HUBS = [
 ];
 
 export const TRENDING_SEARCHES = [
-  "Buy Vapes Online Ahmedabad",
-  "Elfbar BC5000 Ahmedabad Price",
+  "Vape Shop Near Me in Ahmedabad",
+  "Buy Vape Online Ahmedabad",
+  "Disposable Vape Ahmedabad Price",
+  "Elfbar BC5000 & Raya D3 Ahmedabad",
   "Uwell Caliburn G3 Pro Ahmedabad",
   "Lost Mary MT35000 Ahmedabad",
-  "Vaporesso XROS 5 Ahmedabad",
+  "Vaporesso XROS 5 & Armour G Ahmedabad",
   "Geekvape Aegis B60 Gujarat",
   "Nasty Bolt 50K Ahmedabad",
   "Geek Bar Burj 80000 Ahmedabad",
-  "Same Day Vape Delivery Ahmedabad",
-  "Discreet Vape Delivery SG Highway",
-  "100% Genuine Scannable Vapes",
+  "Cash on Delivery Vape Ahmedabad",
+  "Same Day Vape Delivery SG Highway",
+  "Vape Store Satellite & Prahlad Nagar",
+  "Nicotine Salts & E-Liquid Ahmedabad",
+  "100% Genuine QR Verified Vapes",
 ];

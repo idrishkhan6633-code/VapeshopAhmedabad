@@ -39,8 +39,11 @@ export async function generateMetadata({
   }
 
   return {
-    title: `${product.name} — ₹${product.price.toLocaleString("en-IN")} | ${SITE_CONFIG.name}`,
-    description: `${product.description} Same-day 30-60 minute express delivery across Ahmedabad.`,
+    title: `${product.name} Price in Ahmedabad (₹${product.price.toLocaleString("en-IN")})`,
+    description: `Buy 100% original ${product.name} in Ahmedabad at ₹${product.price.toLocaleString("en-IN")}. ${product.puffsOrSpec}. QR-verified with 30-60 min discreet cash on delivery.`,
+    alternates: {
+      canonical: `/products/${product.id}`,
+    },
     openGraph: {
       title: `${product.name} | ${SITE_CONFIG.name}`,
       description: product.description,

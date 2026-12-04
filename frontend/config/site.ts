@@ -3,7 +3,7 @@ export const SITE_CONFIG = {
   shortName: "VAPE SHOP",
   city: "Ahmedabad",
   state: "Gujarat",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://vapeshoppahmedabad.com",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.vapeshoppahmedabad.com",
   logoPath: "/logo.png",
   ogBannerPath: "/images/Neon IGET Vape Product Showcase.png",
   deliveryTime: "30-60 Mins",

@@ -13,9 +13,12 @@ import Footer from "@/components/sections/Footer";
 import { SITE_CONFIG, getWhatsAppUrl } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: `Contact ${SITE_CONFIG.name} — WhatsApp Support & Delivery Areas`,
+  title: `Contact ${SITE_CONFIG.name} — WhatsApp Order & Delivery Support`,
   description:
-    "Fastest way to reach Vape Shop Ahmedabad is WhatsApp for instant stock checks and 30-60 minute express doorstep delivery across Ahmedabad.",
+    "Order 100% genuine vapes on WhatsApp in Ahmedabad. Instant replies, live stock list, and 30-60 minute discreet cash-on-delivery dispatch.",
+  alternates: {
+    canonical: "/contact",
+  },
 };
 
 export default function ContactPage() {

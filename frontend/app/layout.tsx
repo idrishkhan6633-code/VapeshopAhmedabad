@@ -9,10 +9,7 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_CONFIG.name}`,
   },
   description:
-    "Order 100% genuine IGET, ELFBAR, IQOS ILUMA & SMOK vapes in Ahmedabad. QR-verified stock with 30-60 min discreet delivery across SG Highway, Satellite & Bopal.",
-  alternates: {
-    canonical: "/",
-  },
+    "Best Vape Shop in Ahmedabad for 100% genuine IGET, ELFBAR, Uwell Caliburn, Vaporesso & SMOK vapes. QR-verified stock with 30-60 min discreet cash on delivery across SG Highway, Satellite, Prahlad Nagar & Bopal.",
   robots: {
     index: true,
     follow: true,

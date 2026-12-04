@@ -41,7 +41,10 @@ export async function generateMetadata({
 
   return {
     title: `Vape Shop in ${loc.name}, Ahmedabad (${loc.pinCode}) — ${loc.eta} Delivery`,
-    description: `Order 100% genuine disposable vapes, IQOS ILUMA kits, and pod systems in ${loc.name}, Ahmedabad (PIN ${loc.pinCode}) with ${loc.eta} discreet doorstep delivery.`,
+    description: `Buy 100% genuine Elfbar, iGET, Uwell Caliburn, Vaporesso & SMOK vapes in ${loc.name}, Ahmedabad (PIN ${loc.pinCode}) with ${loc.eta} discreet cash on delivery.`,
+    alternates: {
+      canonical: `/locations/${loc.slug}`,
+    },
   };
 }
 
@@ -58,8 +61,63 @@ export default async function LocationDetailPage({ params }: PageProps) {
     (l) => l.slug !== loc.slug && l.zone === loc.zone
   ).slice(0, 6);
 
+  const locationJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Store",
+        name: `${SITE_CONFIG.name} — ${loc.name}`,
+        url: `${SITE_CONFIG.siteUrl}/locations/${loc.slug}`,
+        image: `${SITE_CONFIG.siteUrl}${SITE_CONFIG.ogBannerPath}`,
+        logo: `${SITE_CONFIG.siteUrl}${SITE_CONFIG.logoPath}`,
+        description: `Authentic disposable vapes, pod systems, and e-liquids delivered in ${loc.name}, Ahmedabad (PIN ${loc.pinCode}) within ${loc.eta}.`,
+        areaServed: {
+          "@type": "Place",
+          name: `${loc.name}, Ahmedabad, Gujarat ${loc.pinCode}`,
+        },
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: loc.serviceRange,
+          addressLocality: "Ahmedabad",
+          addressRegion: "Gujarat",
+          postalCode: loc.pinCode,
+          addressCountry: "IN",
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: `${SITE_CONFIG.siteUrl}/`,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Locations",
+            item: `${SITE_CONFIG.siteUrl}/locations`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: loc.name,
+            item: `${SITE_CONFIG.siteUrl}/locations/${loc.slug}`,
+          },
+        ],
+      },
+    ],
+  };
+
   return (
     <div className="min-h-screen flex flex-col bg-[#FAF6EE] text-[#1E1633]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(locationJsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <Navbar />
 
       <main className="flex-1 py-8 sm:py-12">
