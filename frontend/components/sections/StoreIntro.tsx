@@ -171,13 +171,19 @@ export default function StoreIntro() {
           </div>
 
           {activeZone && (
-            <div className="inline-flex items-center gap-2 rounded-lg bg-[#EEE9FA] border border-[#442d84]/20 px-3 py-1.5 text-[11px] text-[#442d84] font-medium">
+            <div className="inline-flex flex-wrap items-center gap-2 rounded-lg bg-[#EEE9FA] border border-[#442d84]/20 px-3 py-1.5 text-[11px] text-[#442d84] font-medium">
               <CheckCircle2 className="h-3.5 w-3.5 shrink-0" />
               <span>
                 Express rider available in <strong>{activeZone.name}</strong> —
                 Estimated delivery in <strong>{activeZone.eta}</strong> with
                 discreet packaging.
               </span>
+              <Link
+                href={`/locations/${activeZone.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")}`}
+                className="font-bold underline hover:text-[#211442]"
+              >
+                Open {activeZone.name} Hub &rarr;
+              </Link>
             </div>
           )}
         </div>

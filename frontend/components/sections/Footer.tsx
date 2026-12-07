@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import {
   MapPin,
   MessageCircle,
@@ -10,10 +11,20 @@ import {
 import {
   FOOTER_BRANDS,
   FOOTER_CATEGORIES,
-  FOOTER_HUBS,
   TRENDING_SEARCHES,
 } from "@/data/catalog";
 import { SITE_CONFIG, getWhatsAppUrl } from "@/config/site";
+
+const HUB_LINKS = [
+  { label: "Vape Delivery SG Highway (25-35 Mins)", href: "/locations/sg-highway" },
+  { label: "Vape Shop Satellite & Prahlad Nagar", href: "/locations/satellite" },
+  { label: "Vape Delivery Sindhu Bhavan Road", href: "/locations/sindhu-bhavan-road" },
+  { label: "Vape Store Bodakdev & Vastrapur", href: "/locations/bodakdev" },
+  { label: "Vape Shop Navrangpura & CG Road", href: "/locations/navrangpura" },
+  { label: "Same-Day Delivery Bopal & South Bopal", href: "/locations/bopal" },
+  { label: "Vape Delivery Thaltej & Science City", href: "/locations/thaltej" },
+  { label: "Vape Delivery Maninagar & Chandkheda", href: "/locations/maninagar" },
+];
 
 export default function Footer() {
   return (
@@ -123,15 +134,15 @@ export default function Footer() {
               <span>Ahmedabad Express Hubs</span>
             </h3>
             <ul className="space-y-2 text-xs text-[#C8B8F2]">
-              {FOOTER_HUBS.map((hub) => (
-                <li key={hub}>
-                  <a
-                    href="#locations"
+              {HUB_LINKS.map((hub) => (
+                <li key={hub.href}>
+                  <Link
+                    href={hub.href}
                     className="inline-flex items-center gap-1.5 hover:text-white transition-colors"
                   >
                     <MapPin className="h-3 w-3 text-[#A78BFA] shrink-0" />
-                    <span>{hub}</span>
-                  </a>
+                    <span>{hub.label}</span>
+                  </Link>
                 </li>
               ))}
             </ul>
