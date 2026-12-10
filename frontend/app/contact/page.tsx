@@ -52,7 +52,7 @@ export default function ContactPage() {
                   Order on WhatsApp
                 </h2>
                 <p className="text-base font-extrabold text-[#442d84]">
-                  +91 62653 21741
+                  <span data-phone="">+91 62653 21741</span>
                 </p>
                 <p className="text-xs text-[#5C5470]">
                   WhatsApp chat only — instant stock confirmation, flavor list,
@@ -64,6 +64,8 @@ export default function ContactPage() {
                 href={getWhatsAppUrl(
                   "Hi! I want to order from Vape Shop Ahmedabad. Please share available stock."
                 )}
+                data-whatsapp-link=""
+                data-whatsapp-text="Hi! I want to order from Vape Shop Ahmedabad. Please share available stock."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-[#442d84] hover:bg-[#36226b] text-[#FAF6EE] font-bold py-3.5 px-5 text-sm shadow-sm transition-colors"

@@ -91,6 +91,8 @@ export default function Navbar() {
               href={getWhatsAppUrl(
                 "Hi! I want to order a vape in Ahmedabad. Please share available stock."
               )}
+              data-whatsapp-link=""
+              data-whatsapp-text="Hi! I want to order a vape in Ahmedabad. Please share available stock."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-lg bg-[#442d84] hover:bg-[#5538a3] border border-[#795bd1]/50 px-4 py-2 text-xs sm:text-sm font-bold text-[#FAF6EE] shadow-sm transition-all"
@@ -131,6 +133,8 @@ export default function Navbar() {
                 href={getWhatsAppUrl(
                   "Hi! I want to order a vape in Ahmedabad. Please share available stock."
                 )}
+                data-whatsapp-link=""
+                data-whatsapp-text="Hi! I want to order a vape in Ahmedabad. Please share available stock."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#442d84] px-4 py-2.5 text-sm font-bold text-[#FAF6EE]"

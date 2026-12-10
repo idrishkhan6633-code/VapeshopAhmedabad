@@ -277,6 +277,8 @@ export default async function ProductDetailPage({ params }: PageProps) {
                   href={getWhatsAppUrl(
                     `Hi! I want to order *${product.name}* (₹${product.price.toLocaleString("en-IN")}) in Ahmedabad. Please confirm availability.`
                   )}
+                  data-whatsapp-link=""
+                  data-whatsapp-text={`Hi! I want to order *${product.name}* (₹${product.price.toLocaleString("en-IN")}) in Ahmedabad. Please confirm availability.`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2.5 rounded-2xl bg-[#442d84] hover:bg-[#36226b] text-[#FAF6EE] font-bold py-4 px-6 text-base shadow-md transition-all"

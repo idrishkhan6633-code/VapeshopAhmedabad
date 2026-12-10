@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
 import { SITE_CONFIG } from "@/config/site";
 
@@ -70,6 +71,11 @@ export default function RootLayout({
     <html lang="en" className="h-full antialiased">
       <body className="min-h-full flex flex-col bg-[#FAF6EE] text-[#1E1633]">
         {children}
+        <Script
+          src="https://analog-mediumvioletred-starling-21.hostingersite.com/embed.js"
+          data-site="vape-shop-ahmedabad-idresh-khan"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

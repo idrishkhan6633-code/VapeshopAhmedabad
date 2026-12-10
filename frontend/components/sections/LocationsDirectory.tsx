@@ -197,6 +197,8 @@ export default function LocationsDirectory() {
                     href={getWhatsAppUrl(
                       `Hi! I want to order a vape in ${loc.name}, Ahmedabad (PIN ${loc.pinCode}). Please share available stock.`
                     )}
+                    data-whatsapp-link=""
+                    data-whatsapp-text={`Hi! I want to order a vape in ${loc.name}, Ahmedabad (PIN ${loc.pinCode}). Please share available stock.`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 rounded-lg bg-[#442d84] hover:bg-[#36226b] px-3.5 py-2 text-xs font-bold text-[#FAF6EE] shadow-xs transition-colors"

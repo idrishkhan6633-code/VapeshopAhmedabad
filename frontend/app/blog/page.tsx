@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Navbar from "@/components/sections/Navbar";
 import BlogDirectory from "@/components/sections/BlogDirectory";
 import Footer from "@/components/sections/Footer";
-import { SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Vape Blog Ahmedabad — Buying Guides, Reviews & Delivery Tips",

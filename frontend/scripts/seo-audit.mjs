@@ -158,6 +158,9 @@ async function main() {
 
   // 7. Key routes & self-canonical check
   for (const route of [
+    "/category/disposable-vapes",
+    "/about",
+    "/age-policy",
     "/locations",
     "/locations/sg-highway",
     "/products/elfbar-bc5000-grape-energy",

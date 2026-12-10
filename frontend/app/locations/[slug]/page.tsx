@@ -207,6 +207,8 @@ export default async function LocationDetailPage({ params }: PageProps) {
                   href={getWhatsAppUrl(
                     `Hi! I want to order a vape for delivery in ${loc.name}, Ahmedabad (PIN ${loc.pinCode}).`
                   )}
+                  data-whatsapp-link=""
+                  data-whatsapp-text={`Hi! I want to order a vape for delivery in ${loc.name}, Ahmedabad (PIN ${loc.pinCode}).`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl bg-[#442d84] hover:bg-[#36226b] text-[#FAF6EE] font-bold px-5 py-3 text-sm shadow-sm transition-colors"

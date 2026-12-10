@@ -108,6 +108,8 @@ export default async function BlogDetailPage({ params }: PageProps) {
               href={getWhatsAppUrl(
                 `Hi! I read "${post.title}" and want to order in Ahmedabad.`
               )}
+              data-whatsapp-link=""
+              data-whatsapp-text={`Hi! I read "${post.title}" and want to order in Ahmedabad.`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#442d84] hover:bg-[#5538a3] border border-[#8b6ee0]/50 px-5 py-3 text-xs font-bold text-[#FAF6EE] shrink-0"

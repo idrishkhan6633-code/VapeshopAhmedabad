@@ -13,6 +13,7 @@ import {
   ShoppingBag,
 } from "lucide-react";
 import { CATEGORIES, CategoryName, PRODUCTS, Product } from "@/data/catalog";
+import { CATEGORY_PAGES } from "@/data/categories";
 import { getWhatsAppUrl } from "@/config/site";
 
 export default function ProductCatalog() {
@@ -119,33 +120,48 @@ export default function ProductCatalog() {
         </div>
 
         {/* Category Filter Tabs */}
-        <div id="brands" className="flex flex-wrap items-center gap-2">
-          {CATEGORIES.map((category) => {
-            const active = selectedCategory === category;
-            return (
-              <button
-                key={category}
-                type="button"
-                onClick={() => setSelectedCategory(category)}
-                className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs sm:text-sm font-semibold border transition-all cursor-pointer ${
-                  active
-                    ? "bg-[#442d84] text-[#FAF6EE] border-[#442d84] shadow-xs"
-                    : "bg-[#FFFDF9] text-[#1E1633] border-[#E5DCCB] hover:border-[#442d84]/40 hover:bg-[#F3ECDE]"
-                }`}
-              >
-                <span>{category}</span>
-                <span
-                  className={`rounded-md px-1.5 py-0.5 text-[11px] font-bold ${
+        <div id="brands" className="space-y-3">
+          <div className="flex flex-wrap items-center gap-2">
+            {CATEGORIES.map((category) => {
+              const active = selectedCategory === category;
+              return (
+                <button
+                  key={category}
+                  type="button"
+                  onClick={() => setSelectedCategory(category)}
+                  className={`inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs sm:text-sm font-semibold border transition-all cursor-pointer ${
                     active
-                      ? "bg-white/20 text-white"
-                      : "bg-[#F3ECDE] text-[#5C5470]"
+                      ? "bg-[#442d84] text-[#FAF6EE] border-[#442d84] shadow-xs"
+                      : "bg-[#FFFDF9] text-[#1E1633] border-[#E5DCCB] hover:border-[#442d84]/40 hover:bg-[#F3ECDE]"
                   }`}
                 >
-                  {categoryCounts[category]}
-                </span>
-              </button>
-            );
-          })}
+                  <span>{category}</span>
+                  <span
+                    className={`rounded-md px-1.5 py-0.5 text-[11px] font-bold ${
+                      active
+                        ? "bg-white/20 text-white"
+                        : "bg-[#F3ECDE] text-[#5C5470]"
+                    }`}
+                  >
+                    {categoryCounts[category]}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2 text-[11px] text-[#5C5470]">
+            <span className="font-bold text-[#442d84]">Category Pages:</span>
+            {CATEGORY_PAGES.map((cat) => (
+              <Link
+                key={cat.slug}
+                href={`/category/${cat.slug}`}
+                className="underline hover:text-[#442d84] transition-colors"
+              >
+                {cat.name}
+              </Link>
+            ))}
+          </div>
         </div>
 
         {/* Selected Cart Summary Bar */}
@@ -171,6 +187,8 @@ export default function ProductCatalog() {
               </button>
               <a
                 href={getWhatsAppUrl(buildCartWhatsAppMessage(cartItems))}
+                data-whatsapp-link=""
+                data-whatsapp-text={buildCartWhatsAppMessage(cartItems)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-full bg-[#442d84] hover:bg-[#5538a3] border border-[#8b6ee0]/50 px-4 py-1.5 text-xs font-bold text-[#FAF6EE]"
@@ -314,6 +332,8 @@ export default function ProductCatalog() {
                           href={getWhatsAppUrl(
                             `Hi! I want to order ${product.name} (₹${product.price.toLocaleString("en-IN")}) in Ahmedabad.`
                           )}
+                          data-whatsapp-link=""
+                          data-whatsapp-text={`Hi! I want to order ${product.name} (₹${product.price.toLocaleString("en-IN")}) in Ahmedabad.`}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#442d84] hover:bg-[#36226b] text-[#FAF6EE] font-bold py-2.5 px-3 text-xs shadow-xs transition-colors"

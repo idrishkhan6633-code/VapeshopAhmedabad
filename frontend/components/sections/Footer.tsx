@@ -10,9 +10,9 @@ import {
 } from "lucide-react";
 import {
   FOOTER_BRANDS,
-  FOOTER_CATEGORIES,
   TRENDING_SEARCHES,
 } from "@/data/catalog";
+import { CATEGORY_PAGES } from "@/data/categories";
 import { SITE_CONFIG, getWhatsAppUrl } from "@/config/site";
 
 const HUB_LINKS = [
@@ -114,14 +114,14 @@ export default function Footer() {
               <span>Categories</span>
             </h3>
             <ul className="space-y-2 text-xs text-[#C8B8F2]">
-              {FOOTER_CATEGORIES.map((item) => (
-                <li key={item}>
-                  <a
-                    href="#products"
+              {CATEGORY_PAGES.map((cat) => (
+                <li key={cat.slug}>
+                  <Link
+                    href={`/category/${cat.slug}`}
                     className="hover:text-white transition-colors"
                   >
-                    &rsaquo; {item}
-                  </a>
+                    &rsaquo; {cat.name}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -173,7 +173,17 @@ export default function Footer() {
             &copy; 2026 {SITE_CONFIG.name}. All rights
             reserved. Strictly for adults (18+/21+ as applicable).
           </p>
-          <p>Theme: #442d84 &amp; Cream • Express Delivery Across Ahmedabad</p>
+          <div className="flex flex-wrap items-center gap-4">
+            <Link href="/about" className="hover:text-white transition-colors">
+              About Us
+            </Link>
+            <Link href="/age-policy" className="hover:text-white transition-colors">
+              18+ Age Policy
+            </Link>
+            <Link href="/contact" className="hover:text-white transition-colors">
+              Contact
+            </Link>
+          </div>
         </div>
       </div>
 
@@ -182,6 +192,8 @@ export default function Footer() {
         href={getWhatsAppUrl(
           "Hi! I want to order a vape in Ahmedabad. Please help me with available options."
         )}
+        data-whatsapp-link=""
+        data-whatsapp-text="Hi! I want to order a vape in Ahmedabad. Please help me with available options."
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Order on WhatsApp"
