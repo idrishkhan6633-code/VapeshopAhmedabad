@@ -29,8 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  // Prioritize top 15 high-volume Ahmedabad hubs in sitemap to maximize crawl budget
-  const locationRoutes: MetadataRoute.Sitemap = AHMEDABAD_LOCATIONS.slice(0, 15).map(
+  const locationRoutes: MetadataRoute.Sitemap = AHMEDABAD_LOCATIONS.map(
     (loc) => ({
       url: `${base}/locations/${loc.slug}`,
       changeFrequency: "weekly",
